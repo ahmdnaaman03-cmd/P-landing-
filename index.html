@@ -1,46 +1,329 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PayDOD | Reducing Returns</title>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <style>
-        body { font-family: 'Inter', sans-serif; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOD Labs — Automation &amp; Software</title>
+  <meta name="description" content="DOD Labs helps Shopify stores reduce Cash-on-Delivery (COD) returns with simple background tools.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="site.js"></script>
+  <style>
+    html[lang="ar"] .lang-en { display: none !important; }
+    html[lang="en"] .lang-ar { display: none !important; }
+    body { font-family: 'Inter', 'IBM Plex Sans Arabic', sans-serif; }
+    html[lang="ar"] body { font-family: 'IBM Plex Sans Arabic', 'Inter', sans-serif; }
+    html[lang="ar"] .heading-tight { letter-spacing: 0 !important; line-height: 1.4 !important; }
+    html[lang="ar"] .label-clean { letter-spacing: 0 !important; }
+  </style>
 </head>
-<body class="bg-[#030712] text-slate-200 antialiased selection:bg-blue-600 selection:text-white min-h-screen flex flex-col items-center justify-between py-20 px-6">
+<body class="bg-[#070B14] text-slate-200 antialiased selection:bg-blue-600 selection:text-white min-h-screen flex flex-col">
 
-    <div></div>
+  <!-- Quiet 37signals-style Top Navigation (no competing mini-logo) -->
+  <header class="border-b border-slate-800/60">
+    <div class="max-w-2xl mx-auto px-6 h-14 flex items-center justify-between gap-4">
+      <nav class="flex items-center gap-6 text-xs sm:text-sm text-slate-400">
+        <a href="faq.html" class="hover:text-white transition">
+          <span class="lang-en">FAQ</span>
+          <span class="lang-ar">الأسئلة الشائعة</span>
+        </a>
+        <a href="support.html" class="hover:text-white transition"><span class="lang-en">Support</span><span class="lang-ar">الدعم الفني</span></a>
+        <a href="privacy.html" class="hover:text-white transition">
+          <span class="lang-en">Privacy</span>
+          <span class="lang-ar">الخصوصية</span>
+        </a>
+        <a href="terms.html" class="hover:text-white transition">
+          <span class="lang-en">Terms</span>
+          <span class="lang-ar">الشروط</span>
+        </a>
+      </nav>
 
-    <main class="flex flex-col items-center text-center max-w-md mx-auto space-y-6">
-        <!-- Logo Icon -->
-        <div class="flex flex-col items-center">
-            <img src="logo.png" alt="PayDOD Mark" class="w-32 h-32 sm:w-36 sm:h-36 rounded-3xl object-contain bg-[#030712] border border-slate-800/80 p-2 shadow-2xl shadow-blue-950/40" onerror="this.style.display='none'">
+      <button data-lang-toggle type="button" class="px-2.5 py-1 rounded border border-slate-800 text-xs font-medium text-slate-300 hover:border-slate-600 hover:text-white transition cursor-pointer">
+        EN
+      </button>
+    </div>
+  </header>
+
+  <!-- Subtle Floating Side Contact Rail (wide screens only, never overlaps text) -->
+  <aside dir="ltr" aria-label="Direct Contact" class="hidden xl:flex fixed right-6 top-1/2 -translate-y-1/2 flex-col gap-2.5 z-30">
+    <a href="https://wa.me/201066004512" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp: +20 106 600 4512" class="w-10 h-10 rounded-full bg-[#25D366]/10 border border-[#25D366]/35 text-[#25D366] hover:bg-[#25D366] hover:text-[#04140A] hover:shadow-[0_0_20px_rgba(37,211,102,0.45)] flex items-center justify-center transition">
+      <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.03 2C6.51 2 2.04 6.47 2.04 11.99c0 1.76.46 3.48 1.34 5L2 22l5.15-1.35a9.95 9.95 0 004.88 1.25h.01c5.52 0 9.99-4.47 9.99-9.99C22.03 6.47 17.55 2 12.03 2zm5.81 14.12c-.24.68-1.42 1.3-1.97 1.38-.5.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.24.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.17 1.4z"/></svg>
+    </a>
+    <a href="tel:+201066004512" aria-label="Call +20 106 600 4512" title="+20 106 600 4512" class="w-10 h-10 rounded-full bg-slate-900/90 border border-slate-800 text-slate-400 hover:border-blue-500/60 hover:text-blue-400 hover:shadow-[0_0_16px_rgba(59,130,246,0.3)] flex items-center justify-center transition">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+    </a>
+    <a href="mailto:ahmed@paydod.online" aria-label="Email ahmed@paydod.online" title="ahmed@paydod.online" class="w-10 h-10 rounded-full bg-slate-900/90 border border-slate-800 text-slate-400 hover:border-slate-500 hover:text-white flex items-center justify-center transition">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
+    </a>
+  </aside>
+
+  <main class="flex-1 max-w-2xl mx-auto px-6 py-16 sm:py-24 w-full space-y-16">
+
+    <!-- Hero: Flush Brand Lockup + Literal 37signals Statement -->
+    <section class="text-center flex flex-col items-center">
+      <!-- Precision-Matched DOD Labs Lockup (Emblem height == Wordmark + Tagline optical height) -->
+      <div dir="ltr" class="inline-flex items-center gap-4 sm:gap-5">
+        <svg class="h-[44px] sm:h-[58px] w-auto shrink-0" viewBox="0 0 68 50" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M0 0H35C44.5 0 51.5 4.8 54 11.5H0V0Z" fill="#F8FAFC"/>
+          <path d="M0 17H57C62.8 17 67 20.4 67 25C67 29.6 62.8 33 57 33H0V17Z" fill="#2563EB"/>
+          <path d="M0 38.5H54C51.5 45.2 44.5 50 35 50H0V38.5Z" fill="#F8FAFC"/>
+        </svg>
+        <div class="text-left flex flex-col justify-between h-[44px] sm:h-[58px] py-[1px]">
+          <div class="text-[38px] sm:text-[52px] tracking-tight leading-[0.82]">
+            <span class="font-bold text-white">DOD</span><span class="font-light text-slate-200"> Lab<span class="text-[#FFE600]">s</span></span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="w-4 h-[3px] rounded-full bg-blue-500 inline-block"></span>
+            <span class="text-[9.5px] sm:text-[11px] font-medium tracking-[0.25em] text-slate-400 uppercase leading-none">Automation &amp; Software</span>
+          </div>
         </div>
+      </div>
 
-        <!-- Tagline -->
-        <p class="text-xs sm:text-sm tracking-[0.3em] text-slate-400 uppercase font-medium pt-2">
-            Reducing Returns
+      <!-- Literal, Plain-Spoken Mission -->
+      <div class="mt-12 sm:mt-14 space-y-3.5 max-w-lg">
+        <h1 class="heading-tight text-xl sm:text-2xl font-medium text-slate-100 leading-snug">
+          <span class="lang-en">We help Shopify stores reduce Cash-on-Delivery (COD) returns.</span>
+          <span class="lang-ar">نساعد متاجر شوبيفاي في تقليل مرتجعات الدفع عند الاستلام (COD).</span>
+        </h1>
+        <p class="text-sm sm:text-base text-slate-400 leading-relaxed">
+          <span class="lang-en">Simple background tools that catch bad order data before it ships—quiet, honest, and built to stay out of your way.</span>
+          <span class="lang-ar">أدوات برمجية بسيطة تعمل في الخلفية لتنظيف بيانات الطلبات قبل طباعة بوليصة الشحن — بدون تعقيد وبدون تأثير على متجرك.</span>
         </p>
+      </div>
 
-        <!-- Action Buttons -->
-        <div class="flex flex-col items-center gap-3 pt-6 w-full max-w-xs">
-            <a href="https://calendly.com/orderping-demo/orderping-demo" target="_blank" class="w-full px-8 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-medium text-sm transition shadow-lg shadow-blue-600/25 text-center">
-                Schedule Demo
-            </a>
-            <a href="mailto:ahmed@paydod.online" class="w-full px-8 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 font-medium text-sm transition text-center">
-                ahmed@paydod.online
-            </a>
+      <!-- Editorial Contact Bar (Icon-only Glowing WhatsApp + Clean Typographic Links) -->
+      <div dir="ltr" class="mt-9 flex flex-wrap items-center justify-center gap-x-4 gap-y-3 text-sm text-slate-400">
+        <a href="https://wa.me/201066004512" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp" class="w-10 h-10 rounded-full bg-[#25D366]/10 border border-[#25D366]/40 text-[#25D366] hover:bg-[#25D366] hover:text-[#04140A] hover:shadow-[0_0_20px_rgba(37,211,102,0.45)] inline-flex items-center justify-center transition">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.03 2C6.51 2 2.04 6.47 2.04 11.99c0 1.76.46 3.48 1.34 5L2 22l5.15-1.35a9.95 9.95 0 004.88 1.25h.01c5.52 0 9.99-4.47 9.99-9.99C22.03 6.47 17.55 2 12.03 2zm5.81 14.12c-.24.68-1.42 1.3-1.97 1.38-.5.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.24.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.17 1.4z"/></svg>
+        </a>
+
+        <span class="hidden sm:inline-block w-px h-4 bg-slate-800"></span>
+
+        <a href="tel:+201066004512" class="text-slate-300 hover:text-white underline decoration-slate-700 hover:decoration-slate-400 underline-offset-4 transition">
+          +20 106 600 4512
+        </a>
+
+        <span class="text-slate-700">&middot;</span>
+
+        <a href="mailto:ahmed@paydod.online" class="text-slate-300 hover:text-white underline decoration-slate-700 hover:decoration-slate-400 underline-offset-4 transition">
+          ahmed@paydod.online
+        </a>
+      </div>
+    </section>
+
+    <hr class="border-slate-800/70">
+
+    <!-- Current Product: Fixer -->
+    <section class="space-y-5">
+      <p class="label-clean text-xs font-medium uppercase tracking-[0.18em] text-slate-500">
+        <span class="lang-en">Current Product</span>
+        <span class="lang-ar">تطبيقنا على شوبيفاي</span>
+      </p>
+
+      <div class="rounded-2xl border border-slate-800/90 bg-slate-900/35 p-6 sm:p-7">
+        <div class="flex flex-col sm:flex-row sm:items-start gap-5">
+          <!-- Crisp High-Contrast Fixer Emblem -->
+          <div class="w-16 h-16 rounded-2xl bg-[#040812] border border-slate-800 flex items-center justify-center p-2 shrink-0">
+            <svg viewBox="0 0 100 112" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Fixer Logo">
+              <rect x="27" y="4" width="46" height="42" rx="9" fill="#173E72"/>
+              <rect x="42" y="10" width="16" height="3" rx="1.5" fill="#040812"/>
+              <path d="M39.5 19.5C38.4 20.6 38 22.3 38.6 24C40.4 28.8 45.2 33.6 50 35.4C51.7 36 53.4 35.6 54.5 34.5L56.6 32.4C57.4 31.6 57.4 30.2 56.5 29.5L53.2 27.1C52.4 26.5 51.3 26.6 50.6 27.3L49.5 28.4C47.7 27.4 46.2 25.9 45.2 24.1L46.3 23C47 22.3 47.1 21.2 46.5 20.4L44.1 17.1C43.4 16.2 42 16.2 41.2 17L39.5 19.5Z" fill="#FFFFFF"/>
+              <path d="M18 49H82C85 49 86.2 52.8 83.6 54.8L57 73.5V82H43V73.5L16.4 54.8C13.8 52.8 15 49 18 49Z" fill="#173E72"/>
+              <circle cx="50" cy="91" r="18" fill="#1D75F2"/>
+              <path d="M41.5 91.5L47.5 97.5L59.5 84.5" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+
+          <div class="flex-1 space-y-3">
+            <div class="space-y-1.5">
+              <h2 class="text-lg sm:text-xl font-semibold text-white" dir="ltr">Fixer Order &amp; Phone Validator</h2>
+              <p class="inline-flex items-center gap-2 text-xs font-medium text-amber-300/90">
+                <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+                <span class="lang-en">Under Review on Shopify App Store</span>
+                <span class="lang-ar">تحت المراجعة حالياً على متجر تطبيقات شوبيفاي</span>
+              </p>
+            </div>
+
+            <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+              <span class="lang-en">Your orders leave the warehouse right the first time. Stop losing shipping fees to broken phone numbers and accidental duplicate orders—automatically, without slowing down your store.</span>
+              <span class="lang-ar">طلباتك تخرج من المخزن صح من أول مرة. يوقفلك مصاريف الشحن اللي بتضيع بسبب الأرقام الغلط والطلبات المكررة، تلقائياً في الخلفية ومن غير ما يأثر على سرعة متجرك.</span>
+            </p>
+
+            <p class="text-xs sm:text-sm text-slate-500 pt-1">
+              <span class="lang-en">Free up to 50 orders/month &middot; Pro $4.99/month unlimited &middot; Cancel anytime</span>
+              <span class="lang-ar">مجاني حتى 50 طلب شهرياً &middot; باقة Pro بـ $4.99 شهرياً بدون حد أقصى &middot; إلغاء في أي وقت</span>
+            </p>
+          </div>
         </div>
-    </main>
+      </div>
+    </section>
 
-    <!-- Minimal Footer -->
-    <footer class="text-center text-xs text-slate-600 pt-8">
-        &copy; 2026 PayDOD &bull; Ahmed Nouman
-    </footer>
+    <hr class="border-slate-800/70">
+
+    <!-- Principles: 37signals Plain-Spoken Manifesto -->
+    <section class="space-y-6">
+      <p class="label-clean text-xs font-medium uppercase tracking-[0.18em] text-slate-500">
+        <span class="lang-en">How We Work</span>
+        <span class="lang-ar">مبادئنا في العمل</span>
+      </p>
+
+      <div class="grid sm:grid-cols-3 gap-7">
+        <div class="space-y-1.5">
+          <h3 class="text-sm sm:text-base font-semibold text-white">
+            <span class="lang-en">Real savings only</span>
+            <span class="lang-ar">النتيجة قبل أي شيء</span>
+          </h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            <span class="lang-en">Every tool we ship has to save you more money and time than it costs.</span>
+            <span class="lang-ar">كل أداة بنبنيها هدفها توفر عليك فلوس ووقت أكتر بكتير من تكلفتها.</span>
+          </p>
+        </div>
+
+        <div class="space-y-1.5">
+          <h3 class="text-sm sm:text-base font-semibold text-white">
+            <span class="lang-en">Plain honesty</span>
+            <span class="lang-ar">صراحة كاملة بدون حيل</span>
+          </h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            <span class="lang-en">Clear pricing, honest product status, and one-click cancellation. Zero dark patterns.</span>
+            <span class="lang-ar">تسعير واضح، حقيقة صريحة في كل مرحلة، وإلغاء بضغطة واحدة بدون تعقيد.</span>
+          </p>
+        </div>
+
+        <div class="space-y-1.5">
+          <h3 class="text-sm sm:text-base font-semibold text-white">
+            <span class="lang-en">Direct to the builder</span>
+            <span class="lang-ar">إنسان حقيقي ورا الكود</span>
+          </h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            <span class="lang-en">No bots or ignored tickets. Reach Ahmed Naaman directly whenever you need help.</span>
+            <span class="lang-ar">بدون روبوتات ولا تذاكر منسية. تواصل مع أحمد نعمان مباشرة في أي وقت.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+
+    <hr class="border-slate-800/70">
+
+    <!-- Website Experience Rating -->
+    <section id="site-rating-box" class="text-center space-y-4">
+      <p class="text-sm text-slate-400">
+        <span class="lang-en">How was your experience with this website?</span>
+        <span class="lang-ar">قيّم تجربتك مع الموقع</span>
+      </p>
+
+      <div id="rating-stars" dir="ltr" class="inline-flex items-center justify-center gap-1.5" role="radiogroup" aria-label="Website Rating">
+        <button type="button" data-star="1" aria-label="1 star" class="star-btn p-1 text-slate-600 hover:text-[#FFE600] transition cursor-pointer"><svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></button>
+        <button type="button" data-star="2" aria-label="2 stars" class="star-btn p-1 text-slate-600 hover:text-[#FFE600] transition cursor-pointer"><svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></button>
+        <button type="button" data-star="3" aria-label="3 stars" class="star-btn p-1 text-slate-600 hover:text-[#FFE600] transition cursor-pointer"><svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></button>
+        <button type="button" data-star="4" aria-label="4 stars" class="star-btn p-1 text-slate-600 hover:text-[#FFE600] transition cursor-pointer"><svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></button>
+        <button type="button" data-star="5" aria-label="5 stars" class="star-btn p-1 text-slate-600 hover:text-[#FFE600] transition cursor-pointer"><svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></button>
+      </div>
+
+      <form id="rating-form" class="hidden max-w-md mx-auto pt-1 space-y-3">
+        <input id="rating-note" type="text" maxlength="240" placeholder="ملاحظة اختيارية / Optional note..." class="w-full rounded-lg bg-slate-900/70 border border-slate-800 focus:border-blue-500 focus:outline-none px-3.5 py-2 text-sm text-slate-200 placeholder:text-slate-500">
+        <button id="rating-submit" type="submit" class="px-4 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs sm:text-sm font-medium transition cursor-pointer">
+          <span class="lang-en">Send Rating</span>
+          <span class="lang-ar">إرسال التقييم</span>
+        </button>
+      </form>
+
+      <p id="rating-status" class="hidden text-xs sm:text-sm text-emerald-400"></p>
+    </section>
+
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="border-t border-slate-800/60">
+    <div class="max-w-2xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+      <p>
+        <span class="lang-en">&copy; 2026 DOD Labs &middot; Ahmed Naaman (Egypt)</span>
+        <span class="lang-ar">&copy; 2026 DOD Labs &middot; أحمد نعمان (مصر)</span>
+      </p>
+      <div class="flex items-center gap-6">
+        <a href="faq.html" class="hover:text-slate-300 transition">
+          <span class="lang-en">FAQ</span>
+          <span class="lang-ar">الأسئلة الشائعة</span>
+        </a>
+        <a href="support.html" class="hover:text-slate-300 transition"><span class="lang-en">Support</span><span class="lang-ar">الدعم الفني</span></a>
+        <a href="privacy.html" class="hover:text-slate-300 transition">
+          <span class="lang-en">Privacy</span>
+          <span class="lang-ar">الخصوصية</span>
+        </a>
+        <a href="terms.html" class="hover:text-slate-300 transition">
+          <span class="lang-en">Terms</span>
+          <span class="lang-ar">الشروط</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+
+  <script>
+    (function () {
+      const stars = document.querySelectorAll('#rating-stars .star-btn');
+      const form = document.getElementById('rating-form');
+      const noteInput = document.getElementById('rating-note');
+      const submitBtn = document.getElementById('rating-submit');
+      const statusEl = document.getElementById('rating-status');
+      let selected = 0;
+
+      function paint(count) {
+        stars.forEach((btn, idx) => {
+          btn.classList.toggle('text-[#FFE600]', idx < count);
+          btn.classList.toggle('text-slate-600', idx >= count);
+        });
+      }
+
+      stars.forEach((btn) => {
+        const val = Number(btn.dataset.star);
+        btn.addEventListener('mouseenter', () => paint(val));
+        btn.addEventListener('mouseleave', () => paint(selected));
+        btn.addEventListener('click', () => {
+          selected = val;
+          paint(selected);
+          form.classList.remove('hidden');
+          statusEl.classList.add('hidden');
+        });
+      });
+
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        if (!selected) return;
+        submitBtn.disabled = true;
+        submitBtn.classList.add('opacity-60');
+        const isAr = document.documentElement.lang === 'ar';
+        try {
+          const res = await fetch('https://formsubmit.co/ajax/ahmed@paydod.online', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify({
+              _subject: `DOD Labs Website Rating: ${selected}/5`,
+              _captcha: 'false',
+              rating: `${selected} / 5`,
+              note: noteInput.value.trim() || '(no note)',
+              page: window.location.href,
+              language: document.documentElement.lang
+            })
+          });
+          if (!res.ok) throw new Error('failed');
+          form.classList.add('hidden');
+          statusEl.textContent = isAr ? 'شكراً لتقييمك! وصلنا رأيك بنجاح.' : 'Thank you! Your rating has been received.';
+          statusEl.classList.remove('hidden', 'text-amber-400');
+          statusEl.classList.add('text-emerald-400');
+        } catch (err) {
+          statusEl.textContent = isAr ? 'تعذّر الإرسال مؤقتاً، حاول مرة أخرى.' : 'Could not send right now, please try again.';
+          statusEl.classList.remove('hidden', 'text-emerald-400');
+          statusEl.classList.add('text-amber-400');
+          submitBtn.disabled = false;
+          submitBtn.classList.remove('opacity-60');
+        }
+      });
+    })();
+  </script>
 
 </body>
 </html>

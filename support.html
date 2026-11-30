@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support — DOD Labs</title>
+  <meta name="description" content="Direct, transparent support from Ahmed Naaman at DOD Labs with clear response tiers.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="site.js"></script>
+  <style>
+    html[lang="ar"] .lang-en { display: none !important; }
+    html[lang="en"] .lang-ar { display: none !important; }
+    body { font-family: 'Inter', 'IBM Plex Sans Arabic', sans-serif; }
+    html[lang="ar"] body { font-family: 'IBM Plex Sans Arabic', 'Inter', sans-serif; }
+    html[lang="ar"] .heading-tight { letter-spacing: 0 !important; line-height: 1.4 !important; }
+    html[lang="ar"] .label-clean { letter-spacing: 0 !important; }
+  </style>
+</head>
+<body class="bg-[#070B14] text-slate-200 antialiased selection:bg-blue-600 selection:text-white min-h-screen flex flex-col">
+
+  <!-- Top Navigation -->
+  <header class="border-b border-slate-800/60">
+    <div class="max-w-2xl mx-auto px-6 h-14 flex items-center justify-between gap-4">
+      <nav class="flex items-center gap-5 sm:gap-6 text-xs sm:text-sm text-slate-400">
+        <a href="index.html" dir="ltr" class="font-semibold text-white hover:text-slate-200 transition">
+          DOD <span class="font-light text-slate-300">Lab<span class="text-[#FFE600]">s</span></span>
+        </a>
+        <a href="faq.html" class="hover:text-white transition">
+          <span class="lang-en">FAQ</span>
+          <span class="lang-ar">الأسئلة الشائعة</span>
+        </a>
+        <a href="support.html" class="text-white font-medium">
+          <span class="lang-en">Support</span>
+          <span class="lang-ar">الدعم الفني</span>
+        </a>
+        <a href="privacy.html" class="hover:text-white transition hidden sm:inline">
+          <span class="lang-en">Privacy</span>
+          <span class="lang-ar">الخصوصية</span>
+        </a>
+        <a href="terms.html" class="hover:text-white transition hidden sm:inline">
+          <span class="lang-en">Terms</span>
+          <span class="lang-ar">الشروط</span>
+        </a>
+      </nav>
+
+      <button data-lang-toggle type="button" class="px-2.5 py-1 rounded border border-slate-800 text-xs font-medium text-slate-300 hover:border-slate-600 hover:text-white transition cursor-pointer">
+        EN
+      </button>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-2xl mx-auto px-6 py-14 sm:py-20 w-full space-y-12">
+
+    <!-- Page Header -->
+    <section class="space-y-3">
+      <p class="label-clean text-xs font-medium uppercase tracking-[0.18em] text-slate-500">
+        <span class="lang-en">Direct Engineer Support</span>
+        <span class="lang-ar">دعم فني مباشر من المطور</span>
+      </p>
+      <h1 class="heading-tight text-2xl sm:text-3xl font-semibold text-white">
+        <span class="lang-en">Pick the channel that matches your urgency.</span>
+        <span class="lang-ar">اختر وسيلة التواصل المناسبة لدرجة استعجالك.</span>
+      </h1>
+      <p class="text-sm sm:text-base text-slate-400 leading-relaxed">
+        <span class="lang-en">There are no bots or tiered call centers here. Ahmed Naaman—the developer who built Fixer—reads and answers every message personally. Using the right level below helps urgent store issues get handled first.</span>
+        <span class="lang-ar">مفيش روبوتات ولا تحويل بين أقسام. أحمد نعمان—المطور اللي بنى Fixer—هو اللي بيقرأ ويرد على كل رسالة بنفسه. اختيار المستوى المناسب تحت بيضمن إن الأعطال العاجلة تاخد أولوية فورية.</span>
+      </p>
+    </section>
+
+    <!-- Step 0: Quick FAQ Pointer -->
+    <div class="rounded-xl border border-slate-800/80 bg-slate-900/30 px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-sm">
+      <p class="text-slate-300">
+        <span class="lang-en">Looking for how a tag, plan limit, or formatting rule works? Most answers are already documented.</span>
+        <span class="lang-ar">بتسأل عن طريقة عمل وسم معين، حد الـ 50 طلب، أو تنسيق الأرقام؟ أغلب الإجابات موجودة بالتفصيل.</span>
+      </p>
+      <a href="faq.html" class="text-blue-400 hover:text-blue-300 font-medium shrink-0 transition">
+        <span class="lang-en">Read FAQ &rarr;</span>
+        <span class="lang-ar">افتح الأسئلة الشائعة &larr;</span>
+      </a>
+    </div>
+
+    <!-- 3 Real Escalation Tiers -->
+    <section class="space-y-4">
+      <h2 class="label-clean text-xs font-medium uppercase tracking-[0.18em] text-slate-500">
+        <span class="lang-en">3 Levels of Contact</span>
+        <span class="lang-ar">مستويات التواصل الثلاثة</span>
+      </h2>
+
+      <div class="space-y-4">
+
+        <!-- Level 1: Email -->
+        <div class="rounded-2xl border border-slate-800/90 bg-slate-900/35 p-6 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-xs font-medium text-slate-300 bg-slate-800 px-2.5 py-1 rounded-full">
+              <span class="lang-en">Level 1 &middot; Standard</span>
+              <span class="lang-ar">المستوى 1 &middot; استفسار عام أو غير عاجل</span>
+            </span>
+            <span class="text-xs text-slate-500">
+              <span class="lang-en">Reply within 24&ndash;48 hours</span>
+              <span class="lang-ar">الرد خلال 24&ndash;48 ساعة</span>
+            </span>
+          </div>
+          <h3 class="text-base font-semibold text-white">
+            <span class="lang-en">Email — General questions, billing &amp; feature requests</span>
+            <span class="lang-ar">البريد الإلكتروني — أسئلة عامة، فواتير، أو اقتراحات</span>
+          </h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            <span class="lang-en">Best for pre-install questions, billing receipts, privacy requests, or sharing a specific edge-case phone number for review.</span>
+            <span class="lang-ar">الأنسب لأسئلة ما قبل التثبيت، استفسارات الفواتير، طلبات الخصوصية، أو إرسال مثال لرقم معين للمراجعة.</span>
+          </p>
+          <div class="pt-1" dir="ltr">
+            <a href="mailto:ahmed@paydod.online?subject=Fixer%20Support%20Request" class="inline-flex items-center gap-2 text-sm font-medium text-slate-200 hover:text-white underline decoration-slate-700 hover:decoration-slate-400 underline-offset-4 transition">
+              ahmed@paydod.online
+            </a>
+          </div>
+        </div>
+
+        <!-- Level 2: WhatsApp -->
+        <div class="rounded-2xl border border-emerald-500/25 bg-emerald-500/[0.04] p-6 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-xs font-medium text-emerald-300 bg-emerald-500/10 border border-emerald-500/25 px-2.5 py-1 rounded-full">
+              <span class="lang-en">Level 2 &middot; Active Store Support</span>
+              <span class="lang-ar">المستوى 2 &middot; متابعة سريعة لمتجر شغّال</span>
+            </span>
+            <span class="text-xs text-slate-400">
+              <span class="lang-en">Same-day reply</span>
+              <span class="lang-ar">الرد في نفس اليوم</span>
+            </span>
+          </div>
+          <h3 class="text-base font-semibold text-white">
+            <span class="lang-en">WhatsApp — Order tags, setup help &amp; quick checks</span>
+            <span class="lang-ar">واتساب مباشر — متابعة طلب معين، وسوم، أو مساعدة سريعة</span>
+          </h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            <span class="lang-en">Use WhatsApp when you are actively fulfilling orders and need a quick check on a phone tag, sync status, or plan upgrade.</span>
+            <span class="lang-ar">استخدم واتساب لو شغّال بتجهّز طلبات دلوقتي ومحتاج مراجعة سريعة لرقم معين أو وسم أو مزامنة الطلبات.</span>
+          </p>
+          <div class="pt-1" dir="ltr">
+            <a href="https://wa.me/201066004512" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 text-sm font-medium text-emerald-300 hover:text-emerald-200 transition">
+              <span class="w-8 h-8 rounded-full bg-[#25D366]/15 border border-[#25D366]/40 text-[#25D366] inline-flex items-center justify-center">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.03 2C6.51 2 2.04 6.47 2.04 11.99c0 1.76.46 3.48 1.34 5L2 22l5.15-1.35a9.95 9.95 0 004.88 1.25h.01c5.52 0 9.99-4.47 9.99-9.99C22.03 6.47 17.55 2 12.03 2zm5.81 14.12c-.24.68-1.42 1.3-1.97 1.38-.5.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.24.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.17 1.4z"/></svg>
+              </span>
+              <span>+20 106 600 4512</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Level 3: Direct Phone Call -->
+        <div class="rounded-2xl border border-amber-500/30 bg-amber-500/[0.04] p-6 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-xs font-medium text-amber-300 bg-amber-500/10 border border-amber-500/25 px-2.5 py-1 rounded-full">
+              <span class="lang-en">Level 3 &middot; Urgent Only</span>
+              <span class="lang-ar">المستوى 3 &middot; للطوارئ العاجلة فقط</span>
+            </span>
+            <span class="text-xs text-slate-400">
+              <span class="lang-en">Top priority &middot; 10:00&ndash;22:00 Cairo (EET)</span>
+              <span class="lang-ar">أولوية قصوى &middot; 10 ص &ndash; 10 م بتوقيت القاهرة</span>
+            </span>
+          </div>
+          <h3 class="text-base font-semibold text-white">
+            <span class="lang-en">Direct Phone Call — Critical outages or billing blockers</span>
+            <span class="lang-ar">اتصال هاتفي مباشر — الأعطال الحرجة أو توقف الخدمة</span>
+          </h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            <span class="lang-en">Reserved for urgent issues: app not loading inside Shopify Admin, stopped webhooks during heavy order volume, or a billing error blocking your workflow.</span>
+            <span class="lang-ar">مخصص للمشاكل الطارئة فقط: توقف معالجة الطلبات وقت ضغط الأوردرات، خطأ يمنع فتح التطبيق داخل شوبيفاي، أو مشكلة عاجلة في الفوترة.</span>
+          </p>
+          <div class="pt-1" dir="ltr">
+            <a href="tel:+201066004512" class="inline-flex items-center gap-2 text-sm font-medium text-amber-300 hover:text-amber-200 underline decoration-amber-500/40 hover:decoration-amber-300 underline-offset-4 transition">
+              +20 106 600 4512
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <hr class="border-slate-800/70">
+
+    <!-- What to include for fastest resolution -->
+    <section class="space-y-4">
+      <h2 class="label-clean text-xs font-medium uppercase tracking-[0.18em] text-slate-500">
+        <span class="lang-en">To Solve It On The First Reply</span>
+        <span class="lang-ar">عشان نحل المشكلة من أول رد</span>
+      </h2>
+      <p class="text-sm text-slate-400">
+        <span class="lang-en">Whenever you write, include these three details so I can check the logs immediately without going back and forth:</span>
+        <span class="lang-ar">لما تبعت رسالة، اكتب معاك الـ 3 بيانات دول عشان أراجع السجل فوراً وأديك الحل من أول مرة:</span>
+      </p>
+      <ul class="space-y-2.5 text-sm text-slate-300 list-disc ps-5">
+        <li>
+          <span class="lang-en"><strong class="text-white">Your Shopify store domain</strong> (e.g. <code dir="ltr" class="text-slate-200 bg-slate-800/80 px-1.5 py-0.5 rounded">your-store.myshopify.com</code>)</span>
+          <span class="lang-ar"><strong class="text-white">نطاق متجرك على شوبيفاي</strong> (مثل <code dir="ltr" class="text-slate-200 bg-slate-800/80 px-1.5 py-0.5 rounded">your-store.myshopify.com</code>)</span>
+        </li>
+        <li>
+          <span class="lang-en"><strong class="text-white">Order number</strong> if the issue is on a specific order (e.g. <code dir="ltr" class="text-slate-200 bg-slate-800/80 px-1.5 py-0.5 rounded">#1042</code>)</span>
+          <span class="lang-ar"><strong class="text-white">رقم الطلب</strong> لو المشكلة تخص طلباً معيناً (مثل <code dir="ltr" class="text-slate-200 bg-slate-800/80 px-1.5 py-0.5 rounded">#1042</code>)</span>
+        </li>
+        <li>
+          <span class="lang-en"><strong class="text-white">One line on what happened</strong> vs. what you expected (a screenshot helps if available)</span>
+          <span class="lang-ar"><strong class="text-white">سطر واضح يصف اللي حصل</strong> واللي كنت متوقعه (وصورة للشاشة لو متاح)</span>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="border-t border-slate-800/60">
+    <div class="max-w-2xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+      <p>
+        <span class="lang-en">&copy; 2026 DOD Labs &middot; Ahmed Naaman (Egypt)</span>
+        <span class="lang-ar">&copy; 2026 DOD Labs &middot; أحمد نعمان (مصر)</span>
+      </p>
+      <div class="flex items-center gap-6">
+        <a href="index.html" class="hover:text-slate-300 transition">
+          <span class="lang-en">Home</span>
+          <span class="lang-ar">الرئيسية</span>
+        </a>
+        <a href="faq.html" class="hover:text-slate-300 transition">
+          <span class="lang-en">FAQ</span>
+          <span class="lang-ar">الأسئلة الشائعة</span>
+        </a>
+        <a href="privacy.html" class="hover:text-slate-300 transition">
+          <span class="lang-en">Privacy</span>
+          <span class="lang-ar">الخصوصية</span>
+        </a>
+        <a href="terms.html" class="hover:text-slate-300 transition">
+          <span class="lang-en">Terms</span>
+          <span class="lang-ar">الشروط</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

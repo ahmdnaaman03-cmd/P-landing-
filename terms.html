@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms of Service — DOD Labs</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="site.js"></script>
+  <style>
+    html[lang="ar"] .lang-en { display: none !important; }
+    html[lang="en"] .lang-ar { display: none !important; }
+    body { font-family: 'Inter', 'IBM Plex Sans Arabic', sans-serif; }
+    html[lang="ar"] body { font-family: 'IBM Plex Sans Arabic', 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-[#070B14] text-slate-200 antialiased min-h-screen flex flex-col">
+
+  <!-- Header -->
+  <header class="border-b border-slate-800/70 sticky top-0 bg-[#070B14]/95 backdrop-blur z-30">
+    <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between gap-4">
+      <a href="index.html" class="inline-flex items-center gap-2.5">
+        <svg class="h-8 w-auto" viewBox="0 0 42 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M2 2H22C27.5 2 32 5.2 33.4 9.5H2V2Z" fill="#F8FAFC"/>
+          <path d="M2 13H34.5C37.8 13 40 15.2 40 18C40 20.8 37.8 23 34.5 23H2V13Z" fill="#2563EB"/>
+          <path d="M2 26.5H33.4C32 30.8 27.5 34 22 34H2V26.5Z" fill="#F8FAFC"/>
+        </svg>
+        <span class="text-lg tracking-tight text-white font-semibold">DOD <span class="font-normal text-slate-400">Labs</span></span>
+      </a>
+
+      <nav class="flex items-center gap-5 text-sm text-slate-400">
+        <a href="faq.html" class="hover:text-white transition"><span class="lang-en">FAQ</span><span class="lang-ar">الأسئلة الشائعة</span></a>
+        <a href="support.html" class="hover:text-white transition"><span class="lang-en">Support</span><span class="lang-ar">الدعم الفني</span></a>
+        <a href="privacy.html" class="hover:text-white transition"><span class="lang-en">Privacy</span><span class="lang-ar">الخصوصية</span></a>
+        <a href="terms.html" class="text-white font-medium"><span class="lang-en">Terms</span><span class="lang-ar">الشروط</span></a>
+        <button data-lang-toggle type="button" class="px-2.5 py-1 rounded-md border border-slate-800 text-xs font-medium text-slate-300 hover:border-slate-600 hover:text-white transition cursor-pointer">عربي</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-5xl mx-auto px-6 py-12 sm:py-16 w-full">
+    <div class="lg:grid lg:grid-cols-12 lg:gap-12">
+
+      <!-- Sticky Table of Contents -->
+      <aside class="lg:col-span-3 mb-10 lg:mb-0">
+        <div class="lg:sticky lg:top-24 space-y-2 text-sm">
+          <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 pb-2">
+            <span class="lang-en">Contents</span>
+            <span class="lang-ar">محتويات الشروط</span>
+          </p>
+          <a href="#middleware" class="block py-1.5 text-slate-400 hover:text-white transition"><span class="lang-en">1. Middleware Role</span><span class="lang-ar">1. طبيعة الخدمة كوسيط</span></a>
+          <a href="#billing" class="block py-1.5 text-slate-400 hover:text-white transition"><span class="lang-en">2. Billing &amp; Cancellation</span><span class="lang-ar">2. الفوترة والإلغاء</span></a>
+          <a href="#use" class="block py-1.5 text-slate-400 hover:text-white transition"><span class="lang-en">3. Acceptable Use</span><span class="lang-ar">3. الاستخدام المقبول</span></a>
+          <a href="#liability" class="block py-1.5 text-slate-400 hover:text-white transition"><span class="lang-en">4. Availability &amp; Liability</span><span class="lang-ar">4. التوافر وحدود المسؤولية</span></a>
+          <a href="#updates" class="block py-1.5 text-slate-400 hover:text-white transition"><span class="lang-en">5. Changes &amp; Contact</span><span class="lang-ar">5. التعديلات والتواصل</span></a>
+        </div>
+      </aside>
+
+      <!-- Document Body -->
+      <article class="lg:col-span-9 space-y-10 text-slate-300 leading-relaxed">
+        <header class="space-y-3 border-b border-slate-800/80 pb-8">
+          <h1 class="text-3xl sm:text-4xl font-semibold text-white tracking-tight">
+            <span class="lang-en">Terms of Service</span>
+            <span class="lang-ar">الشروط والأحكام القانونية</span>
+          </h1>
+          <p class="text-xs text-slate-500">
+            <span class="lang-en">Effective Date: November 29, 2026 &bull; Operated by DOD Labs (Ahmed Naaman)</span>
+            <span class="lang-ar">تاريخ السريان: 29 نوفمبر 2026 &bull; الجهة المشغلة: DOD Labs (أحمد نعمان)</span>
+          </p>
+        </header>
+
+        <section id="middleware" class="space-y-3 scroll-mt-24">
+          <h2 class="text-xl font-semibold text-white"><span class="lang-en">1. Software Middleware Role</span><span class="lang-ar">1. طبيعة الخدمة كوسيط برمجي (Middleware)</span></h2>
+          <p class="lang-en text-slate-400">DOD Labs provides software automation and data-validation middleware (including Fixer Order &amp; Phone Validator) for e-commerce merchants. We are not a licensed payment gateway, financial institution, escrow service, or logistics carrier. Merchants remain solely responsible for fulfilling orders, verifying final delivery details, and complying with local commerce laws.</p>
+          <p class="lang-ar text-slate-400">تقدم DOD Labs أدوات برمجية ووسيط ربط تقني (Middleware) مثل تطبيق Fixer Order &amp; Phone Validator لأتمتة وفحص بيانات التجارة الإلكترونية. نحن لسنا بوابة دفع، ولا مؤسسة مالية، ولا نحتجز أموالاً، ولا نعمل كشركة شحن. يظل التاجر وحده مسؤولاً عن تنفيذ طلباته والتأكد النهائي من بيانات الشحن والالتزام بالقوانين التجارية المعمول بها.</p>
+        </section>
+
+        <section id="billing" class="space-y-3 scroll-mt-24">
+          <h2 class="text-xl font-semibold text-white"><span class="lang-en">2. Honest Billing &amp; Cancellation</span><span class="lang-ar">2. الفوترة الشفافة والإلغاء الفوري</span></h2>
+          <p class="lang-en text-slate-400">Subscriptions for our Shopify apps are billed transparently through Shopify's official Billing API. There are no hidden fees or lock-in contracts. You may cancel your subscription at any time by uninstalling the app from your Shopify Admin.</p>
+          <p class="lang-ar text-slate-400">تتم فوترة اشتراكات تطبيقات شوبيفاي بشفافية كاملة عبر نظام الفوترة الرسمي لـ Shopify. لا توجد أي رسوم خفية أو عقود إلزامية، ويمكنك إلغاء الاشتراك في أي وقت بمجرد إزالة التطبيق من لوحة تحكم متجرك.</p>
+        </section>
+
+        <section id="use" class="space-y-3 scroll-mt-24">
+          <h2 class="text-xl font-semibold text-white"><span class="lang-en">3. Acceptable Use</span><span class="lang-ar">3. الاستخدام المقبول</span></h2>
+          <p class="lang-en text-slate-400">You agree to use our software lawfully for legitimate store operations and not to abuse APIs, attempt unauthorized access, or use our tools for fraudulent or deceptive practices.</p>
+          <p class="lang-ar text-slate-400">تتعهد باستخدام برمجياتنا بشكل قانوني لإدارة عمليات متجرك المشروعة، وعدم إساءة استخدام الواجهات البرمجية أو محاولة الوصول غير المصرح به أو استخدام الأدوات في أي ممارسات مضللة أو غير قانونية.</p>
+        </section>
+
+        <section id="liability" class="space-y-3 scroll-mt-24">
+          <h2 class="text-xl font-semibold text-white"><span class="lang-en">4. Service Availability &amp; Limitation of Liability</span><span class="lang-ar">4. توافر الخدمة وحدود المسؤولية</span></h2>
+          <p class="lang-en text-slate-400">We engineer our services for high reliability, but software is provided "as is" without guarantees of uninterrupted uptime, especially during third-party platform outages (such as Shopify or hosting providers). To the maximum extent permitted by law, DOD Labs' total liability is limited to the fees paid by the merchant during the preceding 30 days.</p>
+          <p class="lang-ar text-slate-400">نصمم خدماتنا بأعلى درجات الاستقرار، لكنها تُقدّم "كما هي" دون ضمان عدم حدوث انقطاعات طارئة ناتجة عن أطراف ثالثة (مثل شوبيفاي أو مزودي الاستضافة). وفي جميع الأحوال، لا تتجاوز المسؤولية الإجمالية لـ DOD Labs قيمة الرسوم التي دفعها التاجر خلال آخر 30 يوماً.</p>
+        </section>
+
+        <section id="updates" class="space-y-3 scroll-mt-24">
+          <h2 class="text-xl font-semibold text-white"><span class="lang-en">5. Changes &amp; Contact</span><span class="lang-ar">5. التعديلات والتواصل</span></h2>
+          <p class="lang-en text-slate-400">We may update these Terms as our products evolve and will update the effective date above. Questions can be sent directly to <a href="mailto:ahmed@paydod.online" class="text-blue-400 hover:underline">ahmed@paydod.online</a>.</p>
+          <p class="lang-ar text-slate-400">قد نقوم بتحديث هذه الشروط مع تطور منتجاتنا مع تحديث تاريخ السريان أعلاه. لأي استفسار قانوني أو تجاري، راسلنا مباشرة على <a href="mailto:ahmed@paydod.online" class="text-blue-400 hover:underline">ahmed@paydod.online</a>.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <!-- Floating Pure Circular WhatsApp Button -->
+  <a href="https://wa.me/201066004512" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp" class="fixed bottom-6 right-6 z-40 inline-flex items-center justify-center w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white shadow-xl shadow-black/50 transition-transform duration-150 hover:scale-105">
+    <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9" />
+      <path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1" />
+    </svg>
+  </a>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800/70">
+    <div class="max-w-5xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+      <p>&copy; 2026 DOD Labs &bull; Ahmed Naaman</p>
+      <div class="flex items-center gap-6">
+        <a href="index.html" class="hover:text-slate-300 transition"><span class="lang-en">Home</span><span class="lang-ar">الرئيسية</span></a>
+        <a href="faq.html" class="hover:text-slate-300 transition"><span class="lang-en">FAQ</span><span class="lang-ar">الأسئلة الشائعة</span></a>
+        <a href="support.html" class="hover:text-slate-300 transition"><span class="lang-en">Support</span><span class="lang-ar">الدعم الفني</span></a>
+        <a href="privacy.html" class="hover:text-slate-300 transition"><span class="lang-en">Privacy Policy</span><span class="lang-ar">سياسة الخصوصية</span></a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

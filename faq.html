@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ &amp; Help — DOD Labs</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="site.js"></script>
+  <style>
+    html[lang="ar"] .lang-en { display: none !important; }
+    html[lang="en"] .lang-ar { display: none !important; }
+    body { font-family: 'Inter', 'IBM Plex Sans Arabic', sans-serif; }
+    html[lang="ar"] body { font-family: 'IBM Plex Sans Arabic', 'Inter', sans-serif; }
+    details summary::-webkit-details-marker { display: none; }
+    details[open] .chevron { transform: rotate(180deg); }
+  </style>
+</head>
+<body class="bg-[#070B14] text-slate-200 antialiased min-h-screen flex flex-col">
+
+  <!-- Header -->
+  <header class="border-b border-slate-800/70 sticky top-0 bg-[#070B14]/95 backdrop-blur z-30">
+    <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between gap-4">
+      <a href="index.html" class="inline-flex items-center gap-2.5">
+        <svg class="h-8 w-auto" viewBox="0 0 42 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M2 2H22C27.5 2 32 5.2 33.4 9.5H2V2Z" fill="#F8FAFC"/>
+          <path d="M2 13H34.5C37.8 13 40 15.2 40 18C40 20.8 37.8 23 34.5 23H2V13Z" fill="#2563EB"/>
+          <path d="M2 26.5H33.4C32 30.8 27.5 34 22 34H2V26.5Z" fill="#F8FAFC"/>
+        </svg>
+        <span class="text-lg tracking-tight text-white font-semibold">DOD <span class="font-normal text-slate-400">Labs</span></span>
+      </a>
+
+      <nav class="flex items-center gap-5 text-sm text-slate-400">
+        <a href="faq.html" class="text-white font-medium"><span class="lang-en">FAQ</span><span class="lang-ar">الأسئلة الشائعة</span></a>
+        <a href="support.html" class="hover:text-white transition"><span class="lang-en">Support</span><span class="lang-ar">الدعم الفني</span></a>
+        <a href="privacy.html" class="hover:text-white transition"><span class="lang-en">Privacy</span><span class="lang-ar">الخصوصية</span></a>
+        <a href="terms.html" class="hover:text-white transition"><span class="lang-en">Terms</span><span class="lang-ar">الشروط</span></a>
+        <button data-lang-toggle type="button" class="px-2.5 py-1 rounded-md border border-slate-800 text-xs font-medium text-slate-300 hover:border-slate-600 hover:text-white transition cursor-pointer">عربي</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-5xl mx-auto px-6 py-12 sm:py-16 w-full">
+    <div class="lg:grid lg:grid-cols-12 lg:gap-12">
+
+      <!-- Left Sticky Navigation -->
+      <aside class="lg:col-span-3 mb-10 lg:mb-0">
+        <div class="lg:sticky lg:top-24 space-y-2 text-sm">
+          <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 pb-2">
+            <span class="lang-en">Categories</span>
+            <span class="lang-ar">الأقسام</span>
+          </p>
+          <a href="#general" class="block py-1.5 text-slate-400 hover:text-white transition"><span class="lang-en">1. About DOD Labs</span><span class="lang-ar">1. عن DOD Labs</span></a>
+          <a href="#fixer" class="block py-1.5 text-slate-400 hover:text-white transition"><span class="lang-en">2. Fixer Order &amp; Phone Validator</span><span class="lang-ar">2. تطبيق Fixer وشوبيفاي</span></a>
+          <a href="#security" class="block py-1.5 text-slate-400 hover:text-white transition"><span class="lang-en">3. Privacy &amp; Data</span><span class="lang-ar">3. البيانات والخصوصية</span></a>
+          <a href="#support" class="block py-1.5 text-slate-400 hover:text-white transition"><span class="lang-en">4. Billing &amp; Support</span><span class="lang-ar">4. الاشتراكات والدعم</span></a>
+        </div>
+      </aside>
+
+      <!-- FAQ Content -->
+      <div class="lg:col-span-9 space-y-12">
+        <div class="space-y-3 border-b border-slate-800/80 pb-8">
+          <h1 class="text-3xl sm:text-4xl font-semibold text-white tracking-tight">
+            <span class="lang-en">Help Center &amp; FAQ</span>
+            <span class="lang-ar">مركز المساعدة والأسئلة الشائعة</span>
+          </h1>
+          <p class="text-slate-400 text-base">
+            <span class="lang-en">Clear, straightforward answers about Fixer Order &amp; Phone Validator, data practices, and support.</span>
+            <span class="lang-ar">إجابات واضحة ومباشرة عن تطبيق Fixer Order &amp; Phone Validator، والتعامل مع البيانات، وطريقة الدعم الفني.</span>
+          </p>
+        </div>
+
+        <section id="general" class="space-y-4 scroll-mt-24">
+          <h2 class="text-lg font-semibold text-white"><span class="lang-en">1. About DOD Labs</span><span class="lang-ar">1. عن DOD Labs</span></h2>
+
+          <details class="group rounded-xl bg-[#0D1322] border border-slate-800/80 p-5" open>
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-medium text-slate-100">
+              <span class="lang-en">What is DOD Labs?</span>
+              <span class="lang-ar">ما هو DOD Labs؟</span>
+              <svg class="chevron w-5 h-5 text-slate-400 shrink-0 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <div class="mt-3 text-sm text-slate-400 leading-relaxed">
+              <p class="lang-en">DOD Labs is an independent software studio founded and operated by Ahmed Naaman. We build lightweight B2B middleware and Shopify apps designed to solve real operational bottlenecks — primarily reducing return rates caused by invalid checkout data.</p>
+              <p class="lang-ar">DOD Labs هو استوديو برمجيات مستقل يديره أحمد نعمان. نبني أدوات B2B خفيفة وتطبيقات ربط (Middleware) لمتاجر شوبيفاي لحل المشاكل التشغيلية الفعلية — وعلى رأسها تقليل المرتجعات الناتجة عن أخطاء بيانات الطلبات وأرقام الهواتف.</p>
+            </div>
+          </details>
+
+          <details class="group rounded-xl bg-[#0D1322] border border-slate-800/80 p-5">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-medium text-slate-100">
+              <span class="lang-en">Are you a payment gateway or shipping company?</span>
+              <span class="lang-ar">هل أنتم بوابة دفع أو شركة شحن؟</span>
+              <svg class="chevron w-5 h-5 text-slate-400 shrink-0 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <div class="mt-3 text-sm text-slate-400 leading-relaxed">
+              <p class="lang-en">No. We strictly operate as a software and middleware provider. We never hold merchant funds, process card settlements, or transport physical packages.</p>
+              <p class="lang-ar">لا. عملنا محصور تماماً كوسيط برمجي (Software Middleware). لا نحتجز أي أموال للتجار، ولا نعمل كبوابة دفع، ولا نقوم بالشحن الفعلي للطلبات.</p>
+            </div>
+          </details>
+        </section>
+
+        <section id="fixer" class="space-y-4 scroll-mt-24">
+          <h2 class="text-lg font-semibold text-white"><span class="lang-en">2. Fixer Order &amp; Phone Validator</span><span class="lang-ar">2. تطبيق Fixer Order &amp; Phone Validator</span></h2>
+
+          <details class="group rounded-xl bg-[#0D1322] border border-slate-800/80 p-5">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-medium text-slate-100">
+              <span class="lang-en">How does Fixer Order &amp; Phone Validator work inside Shopify?</span>
+              <span class="lang-ar">كيف يعمل تطبيق Fixer Order &amp; Phone Validator داخل متجر شوبيفاي؟</span>
+              <svg class="chevron w-5 h-5 text-slate-400 shrink-0 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <div class="mt-3 text-sm text-slate-400 leading-relaxed">
+              <p class="lang-en">When a new order arrives, Fixer Order &amp; Phone Validator checks the customer's phone number against international E.164 rules via Shopify backend webhooks. Valid numbers are cleanly formatted; invalid or unreachable numbers are automatically tagged with <code class="text-slate-200" dir="ltr">Fixer Invalid Phone</code> so your team catches them before shipping.</p>
+              <p class="lang-ar">بمجرد وصول طلب جديد، يفحص تطبيق Fixer Order &amp; Phone Validator رقم هاتف العميل في الخلفية عبر Shopify Webhooks وفق معيار E.164 الدولي. الأرقام الصحيحة يتم تنسيقها تلقائياً، والأرقام الناقصة أو غير الصالحة تأخذ وسم <code class="text-slate-200" dir="ltr">Fixer Invalid Phone</code> فوراً عشان فريقك يراجعها قبل ما يدفع مصاريف شحن على الفاضي.</p>
+            </div>
+          </details>
+
+          <details class="group rounded-xl bg-[#0D1322] border border-slate-800/80 p-5">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-medium text-slate-100">
+              <span class="lang-en">Does it slow down my storefront or checkout?</span>
+              <span class="lang-ar">هل يؤثر التطبيق على سرعة المتجر أو صفحة الدفع؟</span>
+              <svg class="chevron w-5 h-5 text-slate-400 shrink-0 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <div class="mt-3 text-sm text-slate-400 leading-relaxed">
+              <p class="lang-en">No. It runs entirely on the server side through Shopify's official Admin API and Webhooks, injecting zero heavy JavaScript into your storefront theme.</p>
+              <p class="lang-ar">لا إطلاقاً. التطبيق يعمل بالكامل في الخلفية عبر واجهات Shopify الرسمية (Admin API وWebhooks)، ولا يضيف أي ملفات ثقيلة على واجهة متجرك أو صفحة الدفع.</p>
+            </div>
+          </details>
+        </section>
+
+        <section id="security" class="space-y-4 scroll-mt-24">
+          <h2 class="text-lg font-semibold text-white"><span class="lang-en">3. Privacy &amp; Data</span><span class="lang-ar">3. البيانات والخصوصية</span></h2>
+
+          <details class="group rounded-xl bg-[#0D1322] border border-slate-800/80 p-5">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-medium text-slate-100">
+              <span class="lang-en">What happens to my store data if I uninstall?</span>
+              <span class="lang-ar">ماذا يحدث لبيانات متجري إذا ألغيت تثبيت التطبيق؟</span>
+              <svg class="chevron w-5 h-5 text-slate-400 shrink-0 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <div class="mt-3 text-sm text-slate-400 leading-relaxed">
+              <p class="lang-en">Access tokens are revoked immediately upon uninstallation, and stored shop data is permanently erased in compliance with Shopify's mandatory GDPR webhooks. Read full details in our <a href="privacy.html" class="text-blue-400 hover:underline">Privacy Policy</a>.</p>
+              <p class="lang-ar">بمجرد إلغاء التثبيت تتوقف صلاحيات الوصول فوراً، ويتم حذف بيانات المتجر نهائياً التزاماً بمتطلبات Shopify ومعايير GDPR. التفاصيل الكاملة موجودة في <a href="privacy.html" class="text-blue-400 hover:underline">سياسة الخصوصية</a>.</p>
+            </div>
+          </details>
+        </section>
+
+        <section id="support" class="space-y-4 scroll-mt-24">
+          <h2 class="text-lg font-semibold text-white"><span class="lang-en">4. Billing &amp; Support</span><span class="lang-ar">4. الاشتراكات والدعم</span></h2>
+
+          <details class="group rounded-xl bg-[#0D1322] border border-slate-800/80 p-5">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-medium text-slate-100">
+              <span class="lang-en">How much does it cost and how do I get support?</span>
+              <span class="lang-ar">ما هي تكلفة الاشتراك وكيف أتواصل مع الدعم الفني؟</span>
+              <svg class="chevron w-5 h-5 text-slate-400 shrink-0 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <div class="mt-3 text-sm text-slate-400 leading-relaxed">
+              <p class="lang-en">The Free plan covers up to 50 orders/month, and the Pro plan is $4.99/month for unlimited orders via Shopify Billing. For direct support, tap the green WhatsApp icon at the bottom corner or email <a href="mailto:ahmed@paydod.online" class="text-blue-400 hover:underline">ahmed@paydod.online</a>.</p>
+              <p class="lang-ar">الباقة المجانية تغطي حتى 50 طلب شهرياً، وباقة Pro بـ 4.99 دولار شهرياً لطلبات غير محدودة عبر نظام فوترة شوبيفاي الرسمي. للدعم المباشر اضغط على أيقونة واتساب أسفل الشاشة أو راسلنا على <a href="mailto:ahmed@paydod.online" class="text-blue-400 hover:underline">ahmed@paydod.online</a>.</p>
+            </div>
+          </details>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- Floating Pure Circular WhatsApp Button -->
+  <a href="https://wa.me/201066004512" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp" class="fixed bottom-6 right-6 z-40 inline-flex items-center justify-center w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white shadow-xl shadow-black/50 transition-transform duration-150 hover:scale-105">
+    <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9" />
+      <path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1" />
+    </svg>
+  </a>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800/70">
+    <div class="max-w-5xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+      <p>&copy; 2026 DOD Labs &bull; Ahmed Naaman</p>
+      <div class="flex items-center gap-6">
+        <a href="index.html" class="hover:text-slate-300 transition"><span class="lang-en">Home</span><span class="lang-ar">الرئيسية</span></a>
+        <a href="support.html" class="hover:text-slate-300 transition"><span class="lang-en">Support</span><span class="lang-ar">الدعم الفني</span></a>
+        <a href="privacy.html" class="hover:text-slate-300 transition"><span class="lang-en">Privacy Policy</span><span class="lang-ar">سياسة الخصوصية</span></a>
+        <a href="terms.html" class="hover:text-slate-300 transition"><span class="lang-en">Terms of Service</span><span class="lang-ar">الشروط القانونية</span></a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
