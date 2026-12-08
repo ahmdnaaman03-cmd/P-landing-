@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لماذا ترفض شركات الشحن بوالص شوبيفاي بسبب الأرقام العربية وكيف يحل معيار E.164 المشكلة — DOD Labs</title>
+  <meta name="description" content="دليل تقني عملي لمتاجر شوبيفاي في مصر والخليج: لماذا تفشل بوالص الشحن ورسائل واتساب بسبب الأرقام العربية (٠١٠/٠٥٠) وغياب كود الدولة، وكيف يعمل التحويل التلقائي إلى صيغة E.164.">
+  <link rel="canonical" href="https://paydod.online/guide-arabic-phone-e164-shopify.html">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Why Couriers Reject Shopify COD Labels Over Arabic Digits — and How E.164 Fixes It",
+    "author": { "@type": "Person", "name": "Ahmed Naaman" },
+    "publisher": { "@type": "Organization", "name": "DOD Labs", "url": "https://paydod.online" },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "mainEntityOfPage": "https://paydod.online/guide-arabic-phone-e164-shopify.html"
+  }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="site.js"></script>
+  <style>
+    html[lang="ar"] .lang-en { display: none !important; }
+    html[lang="en"] .lang-ar { display: none !important; }
+    body { font-family: 'Inter', 'IBM Plex Sans Arabic', sans-serif; }
+    html[lang="ar"] body { font-family: 'IBM Plex Sans Arabic', 'Inter', sans-serif; }
+    html[lang="ar"] .heading-tight { letter-spacing: 0 !important; line-height: 1.45 !important; }
+  </style>
+</head>
+<body class="bg-[#070B14] text-slate-200 antialiased selection:bg-blue-600 selection:text-white min-h-screen flex flex-col">
+
+  <!-- Header -->
+  <header class="border-b border-slate-800/70 sticky top-0 bg-[#070B14]/95 backdrop-blur z-30">
+    <div class="max-w-3xl mx-auto px-6 h-16 flex items-center justify-between gap-4">
+      <a href="index.html" class="inline-flex items-center gap-2.5">
+        <svg class="h-7 w-auto" viewBox="0 0 42 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M2 2H22C27.5 2 32 5.2 33.4 9.5H2V2Z" fill="#F8FAFC"/>
+          <path d="M2 13H34.5C37.8 13 40 15.2 40 18C40 20.8 37.8 23 34.5 23H2V13Z" fill="#2563EB"/>
+          <path d="M2 26.5H33.4C32 30.8 27.5 34 22 34H2V26.5Z" fill="#F8FAFC"/>
+        </svg>
+        <span class="text-base tracking-tight text-white font-semibold">DOD <span class="font-normal text-slate-400">Labs</span></span>
+      </a>
+
+      <nav class="flex items-center gap-4 sm:gap-5 text-xs sm:text-sm text-slate-400">
+        <a href="index.html#guides" class="text-white font-medium"><span class="lang-en">Guides</span><span class="lang-ar">أدلة تقنية</span></a>
+        <a href="faq.html" class="hover:text-white transition"><span class="lang-en">FAQ</span><span class="lang-ar">الأسئلة الشائعة</span></a>
+        <a href="support.html" class="hover:text-white transition"><span class="lang-en">Support</span><span class="lang-ar">الدعم الفني</span></a>
+        <button data-lang-toggle type="button" class="px-2.5 py-1 rounded-md border border-slate-800 text-xs font-medium text-slate-300 hover:border-slate-600 hover:text-white transition cursor-pointer">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-3xl mx-auto px-6 py-12 sm:py-16 w-full">
+    <article class="space-y-10">
+
+      <!-- Breadcrumb & Meta -->
+      <header class="space-y-5 border-b border-slate-800/80 pb-8">
+        <div class="flex flex-wrap items-center gap-2 text-xs text-slate-400">
+          <a href="index.html#guides" class="hover:text-white transition">
+            <span class="lang-en">&larr; All Guides</span>
+            <span class="lang-ar">&rarr; كل الأدلة التقنية</span>
+          </a>
+          <span class="text-slate-700">&middot;</span>
+          <span class="text-blue-400">
+            <span class="lang-en">Shopify &amp; E.164</span>
+            <span class="lang-ar">شوبيفاي ومعيار E.164</span>
+          </span>
+          <span class="text-slate-700">&middot;</span>
+          <span>
+            <span class="lang-en">4 min read</span>
+            <span class="lang-ar">قراءة في 4 دقائق</span>
+          </span>
+        </div>
+
+        <h1 class="heading-tight text-2xl sm:text-4xl font-bold text-white leading-tight">
+          <span class="lang-en">Why Couriers Reject Shopify COD Labels Over Arabic Digits — and How E.164 Fixes It</span>
+          <span class="lang-ar">لماذا ترفض شركات الشحن بوالص شوبيفاي بسبب الأرقام العربية وكيف يحل معيار E.164 المشكلة</span>
+        </h1>
+
+        <p class="text-base sm:text-lg text-slate-400 leading-relaxed">
+          <span class="lang-en">When a customer checks out on mobile in Egypt or the GCC, Shopify accepts almost anything typed into the shipping phone box. Courier APIs and WhatsApp automation do not.</span>
+          <span class="lang-ar">عندما يطلب عميل من هاتفه في مصر أو الخليج، يقبل نموذج الـ Checkout في شوبيفاي تقريباً أي نص مكتوب في خانة رقم الهاتف — لكن أنظمة شركات الشحن ورسائل تأكيد واتساب لا تقبل ذلك.</span>
+        </p>
+
+        <p class="text-xs text-slate-500">
+          <span class="lang-en">By Ahmed Naaman &middot; DOD Labs &middot; Updated December 2026</span>
+          <span class="lang-ar">كتبها أحمد نعمان &middot; DOD Labs &middot; تحديث ديسمبر 2026</span>
+        </p>
+      </header>
+
+      <!-- Section 1: Real Operational Diagnosis -->
+      <section class="space-y-4">
+        <h2 class="text-xl font-semibold text-white">
+          <span class="lang-en">1. What actually breaks between Shopify Checkout and your courier</span>
+          <span class="lang-ar">1. ما الذي يتعطل فعلياً بين Checkout شوبيفاي وشركة الشحن؟</span>
+        </h2>
+
+        <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+          <span class="lang-en">During audits of Shopify stores running Cash-on-Delivery (COD) in Egypt, Saudi Arabia, and the UAE, three quiet data faults appear inside shipping addresses every single day:</span>
+          <span class="lang-ar">أثناء مراجعة طلبات متاجر شوبيفاي التي تعتمد على الدفع عند الاستلام (COD) في مصر والسعودية والإمارات، تتكرر ثلاث مشاكل يومية في بيانات عنوان الشحن:</span>
+        </p>
+
+        <ol class="space-y-3 text-sm sm:text-base text-slate-300 list-decimal list-inside marker:text-blue-400 marker:font-semibold">
+          <li>
+            <span class="lang-en"><strong class="text-white">Eastern Arabic numerals:</strong> Customers using an Arabic phone keyboard type <code class="text-amber-300" dir="ltr">٠١٠١٢٣٤٥٦٧٨</code> or <code class="text-amber-300" dir="ltr">٠٥٥١٢٣٤٥٦٧</code>. To a human eye, the number looks valid. To courier APIs (Bosta, Aramex, SMSA, Mylerz) expecting ASCII digits (<code dir="ltr">0–9</code>), the payload fails validation or strips the phone field entirely.</span>
+            <span class="lang-ar"><strong class="text-white">الأرقام العربية الشرقية:</strong> يكتب العميل من لوحة المفاتيح العربية رقماً مثل <code class="text-amber-300" dir="ltr">٠١٠١٢٣٤٥٦٧٨</code> أو <code class="text-amber-300" dir="ltr">٠٥٥١٢٣٤٥٦٧</code>. بالعين يبدو الرقم سليماً، لكن واجهات برمجة شركات الشحن (مثل بوسطة وأرامكس وسمسا ومايلرز) تنتظر أرقاماً قياسية (<code dir="ltr">0–9</code>) فترفض البوليصة أو تسحب الرقم فارغاً.</span>
+          </li>
+          <li>
+            <span class="lang-en"><strong class="text-white">Missing country prefix or extra local zeros:</strong> Numbers saved as <code class="text-amber-300" dir="ltr">010 1234 5678</code>, <code class="text-amber-300" dir="ltr">00966 50 111 2222</code>, or <code class="text-amber-300" dir="ltr">+2001012345678</code> break automated WhatsApp order confirmations and SMS tracking links.</span>
+            <span class="lang-ar"><strong class="text-white">غياب كود الدولة أو تكرار الصفر المحلي:</strong> أرقام مثل <code class="text-amber-300" dir="ltr">010 1234 5678</code> أو <code class="text-amber-300" dir="ltr">00966 50 111 2222</code> أو <code class="text-amber-300" dir="ltr">+2001012345678</code> تعطل رسائل التأكيد التلقائية عبر واتساب وروابط التتبع عبر SMS.</span>
+          </li>
+          <li>
+            <span class="lang-en"><strong class="text-white">Missing or extra digits:</strong> A single missed tap leaves a 9-digit mobile number. If the warehouse prints the label without catching it, the courier attempts delivery, cannot reach the buyer, and bills you for round-trip return shipping.</span>
+            <span class="lang-ar"><strong class="text-white">رقم ناقص أو زائد خانة:</strong> غلطة كتابة واحدة تترك الرقم ناقصاً. إذا طبع المخزن البوليصة قبل اكتشافه، يخرج المندوب ولا يستطيع الوصول للعميل، ويعود الطرد مرتجعاً وتتحمل أنت تكلفة الشحن ذهاباً وعودة.</span>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Section 2: E.164 Reference Table -->
+      <section class="space-y-4">
+        <h2 class="text-xl font-semibold text-white">
+          <span class="lang-en">2. What the E.164 standard actually requires</span>
+          <span class="lang-ar">2. ما هو معيار E.164 الدولي ولماذا تعتمد عليه شركات الشحن؟</span>
+        </h2>
+
+        <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+          <span class="lang-en">E.164 is the international phone format used by telecom carriers, WhatsApp Business API, and modern shipping integrations: a leading <code class="text-slate-100" dir="ltr">+</code>, followed by the country code and subscriber number, with zero spaces, hyphens, or leading trunk zeros.</span>
+          <span class="lang-ar">معيار E.164 هو الصيغة الدولية الموحدة التي تفهمها شركات الشحن وبوابات واتساب للأعمال دون أخطاء: علامة <code class="text-slate-100" dir="ltr">+</code> متبوعة بكود الدولة ثم رقم الجوال مباشرة، بدون مسافات أو شرطات أو الصفر المحلي الزائد.</span>
+        </p>
+
+        <div class="overflow-x-auto rounded-xl border border-slate-800/90 bg-[#0D1322]">
+          <table class="w-full text-sm text-left" dir="ltr">
+            <thead class="bg-slate-900/90 text-slate-400 text-xs uppercase border-b border-slate-800">
+              <tr>
+                <th class="px-4 py-3">Market</th>
+                <th class="px-4 py-3">Raw Checkout Input</th>
+                <th class="px-4 py-3">E.164 Normalized</th>
+                <th class="px-4 py-3">Result</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-800/70 text-slate-300">
+              <tr>
+                <td class="px-4 py-3 font-medium text-white">Egypt (EG)</td>
+                <td class="px-4 py-3 text-amber-300">٠١٠ ١٢٣٤ ٥٦٧٨</td>
+                <td class="px-4 py-3 font-mono text-emerald-400">+201012345678</td>
+                <td class="px-4 py-3 text-xs text-emerald-400">Courier &amp; WhatsApp Ready</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3 font-medium text-white">Saudi Arabia (SA)</td>
+                <td class="px-4 py-3 text-amber-300">00966 55 123 4567</td>
+                <td class="px-4 py-3 font-mono text-emerald-400">+966551234567</td>
+                <td class="px-4 py-3 text-xs text-emerald-400">Courier &amp; WhatsApp Ready</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3 font-medium text-white">UAE (AE)</td>
+                <td class="px-4 py-3 text-amber-300">050-999-8888</td>
+                <td class="px-4 py-3 font-mono text-emerald-400">+971509998888</td>
+                <td class="px-4 py-3 text-xs text-emerald-400">Courier &amp; WhatsApp Ready</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3 font-medium text-white">Invalid Length</td>
+                <td class="px-4 py-3 text-rose-400">0551234</td>
+                <td class="px-4 py-3 text-slate-500">— (Not modified)</td>
+                <td class="px-4 py-3 text-xs text-rose-400">Flagged for Review</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Section 3: Why not block checkout? -->
+      <section class="space-y-4">
+        <h2 class="text-xl font-semibold text-white">
+          <span class="lang-en">3. Why fixing phone numbers in the background beats blocking checkout</span>
+          <span class="lang-ar">3. لماذا يضر تعطيل صفحة الـ Checkout وما البديل العملي؟</span>
+        </h2>
+
+        <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+          <span class="lang-en">Some merchants try to inject strict front-end regex scripts or custom checkout forms to force customers to type <code dir="ltr">+20</code> manually. In practice, that adds friction on mobile and causes genuine buyers to abandon the order — especially on non-Plus Shopify plans where native Checkout cannot be modified with custom JavaScript.</span>
+          <span class="lang-ar">يحاول بعض التجار وضع نماذج مخصصة أو تقييد خانة الهاتف لإجبار العميل على كتابة كود الدولة يدوياً. عملياً، يرفع ذلك معدل ترك السلة على الموبايل — فضلاً عن أن خطط شوبيفاي الأساسية لا تسمح أصلاً بحقن JavaScript مخصص داخل صفحة الـ Checkout.</span>
+        </p>
+
+        <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+          <span class="lang-en">The clean architectural approach is server-side normalization using Shopify's <code class="text-slate-100" dir="ltr">orders/create</code> Webhook and Admin API:</span>
+          <span class="lang-ar">الحل الهندسي النظيف يتم بالكامل في الخلفية بعد إتمام الطلب مباشرة عبر <code class="text-slate-100" dir="ltr">orders/create</code> Webhook وواجهة Admin API الرسمية:</span>
+        </p>
+
+        <ol class="space-y-2.5 text-sm sm:text-base text-slate-300 list-decimal list-inside marker:text-blue-400 marker:font-semibold">
+          <li>
+            <span class="lang-en">Let the buyer finish Checkout naturally in whatever digit style their phone keyboard uses.</span>
+            <span class="lang-ar">اترك العميل يتم طلبه بسلاسة دون أي عوائق أو رسائل خطأ مزعجة في صفحة الدفع.</span>
+          </li>
+          <li>
+            <span class="lang-en">Immediately transliterate Arabic/Persian numerals (<code dir="ltr">٠–٩</code>) to ASCII (<code dir="ltr">0–9</code>), strip non-numeric noise, and infer the country dial code from Shopify's shipping address <code dir="ltr">country_code</code>.</span>
+            <span class="lang-ar">حوّل الأرقام العربية فوراً إلى أرقام قياسية (<code dir="ltr">0–9</code>)، واحذف المسافات والرموز، وأضف كود الدولة الصحيح بناءً على دولة الشحن المسجلة في الطلب.</span>
+          </li>
+          <li>
+            <span class="lang-en">Validate exact national length and mobile prefix rules (e.g., 10 digits after <code dir="ltr">+20</code> for Egypt, 9 digits after <code dir="ltr">+966</code> for KSA).</span>
+            <span class="lang-ar">تحقق من صحة طول الرقم ومقدمة الشبكة لكل دولة (مثل 10 أرقام بعد <code dir="ltr">+20</code> في مصر، أو 9 أرقام بعد <code dir="ltr">+966</code> في السعودية).</span>
+          </li>
+          <li>
+            <span class="lang-en">If valid, write the clean E.164 number back to the order's shipping address so your courier integration pulls it clean. If invalid, leave the raw text intact and apply a clear order tag so your operations team contacts the customer before printing the label.</span>
+            <span class="lang-ar">إذا كان الرقم سليماً، يُحدّث تلقائياً في عنوان الشحن لتسحبه شركة الشحن جاهزاً. وإذا كان ناقصاً أو غير صالح، يُترك كما هو مع إضافة وسم واضح ليتواصل فريقك مع العميل قبل طباعة البوليصة.</span>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Section 4: Low-Friction Honest Solution Box -->
+      <section class="rounded-2xl border border-slate-800 bg-slate-900/50 p-6 sm:p-7 space-y-4">
+        <h2 class="text-lg font-semibold text-white">
+          <span class="lang-en">Automate this on Shopify without writing webhook code</span>
+          <span class="lang-ar">طبّق هذه الخطوات تلقائياً على متجرك بدون كتابة كود</span>
+        </h2>
+        <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+          <span class="lang-en">We built <strong class="text-white">Fixer Order &amp; Phone Validator</strong> specifically to run this exact pipeline in the background — zero theme edits, free up to 50 orders/month, and $4.99/month for unlimited orders.</span>
+          <span class="lang-ar">بنينا تطبيق <strong class="text-white">Fixer Order &amp; Phone Validator</strong> لتنفيذ هذا المسار تلقائياً في الخلفية لمتاجر شوبيفاي — بدون تعديل القالب، ومجاني حتى 50 طلباً شهرياً، وباقة Pro بـ $4.99 شهرياً لطلبات غير محدودة.</span>
+        </p>
+        <div class="flex flex-wrap items-center gap-4 pt-1">
+          <a href="https://apps.shopify.com/fixer-order-phone-validator" target="_blank" rel="noopener noreferrer" class="lang-en inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-sm font-medium transition">
+            View Fixer on Shopify App Store &rarr;
+          </a>
+          <a href="https://apps.shopify.com/fixer-order-phone-validator?locale=ar" target="_blank" rel="noopener noreferrer" class="lang-ar inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-sm font-medium transition">
+            تصفّح Fixer على متجر شوبيفاي &larr;
+          </a>
+          <a href="guide-stop-duplicate-cod-orders-shopify.html" class="text-xs sm:text-sm text-slate-400 hover:text-white underline decoration-slate-700 underline-offset-4 transition">
+            <span class="lang-en">Next guide: Duplicate COD Orders &rarr;</span>
+            <span class="lang-ar">الدليل التالي: إيقاف الطلبات المكررة &larr;</span>
+          </a>
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800/70">
+    <div class="max-w-3xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+      <p>&copy; 2026 DOD Labs &bull; Ahmed Naaman</p>
+      <div class="flex items-center gap-5">
+        <a href="index.html" class="hover:text-slate-300 transition"><span class="lang-en">Home</span><span class="lang-ar">الرئيسية</span></a>
+        <a href="faq.html" class="hover:text-slate-300 transition"><span class="lang-en">FAQ</span><span class="lang-ar">الأسئلة الشائعة</span></a>
+        <a href="support.html" class="hover:text-slate-300 transition"><span class="lang-en">Support</span><span class="lang-ar">الدعم الفني</span></a>
+        <a href="privacy.html" class="hover:text-slate-300 transition"><span class="lang-en">Privacy</span><span class="lang-ar">الخصوصية</span></a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

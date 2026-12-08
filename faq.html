@@ -32,7 +32,8 @@
         <span class="text-lg tracking-tight text-white font-semibold">DOD <span class="font-normal text-slate-400">Labs</span></span>
       </a>
 
-      <nav class="flex items-center gap-5 text-sm text-slate-400">
+      <nav class="flex items-center gap-4 sm:gap-5 text-sm text-slate-400">
+        <a href="index.html#guides" class="hover:text-white transition"><span class="lang-en">Guides</span><span class="lang-ar">أدلة تقنية</span></a>
         <a href="faq.html" class="text-white font-medium"><span class="lang-en">FAQ</span><span class="lang-ar">الأسئلة الشائعة</span></a>
         <a href="support.html" class="hover:text-white transition"><span class="lang-en">Support</span><span class="lang-ar">الدعم الفني</span></a>
         <a href="privacy.html" class="hover:text-white transition"><span class="lang-en">Privacy</span><span class="lang-ar">الخصوصية</span></a>
@@ -56,6 +57,21 @@
           <a href="#fixer" class="block py-1.5 text-slate-400 hover:text-white transition"><span class="lang-en">2. Fixer Order &amp; Phone Validator</span><span class="lang-ar">2. تطبيق Fixer وشوبيفاي</span></a>
           <a href="#security" class="block py-1.5 text-slate-400 hover:text-white transition"><span class="lang-en">3. Privacy &amp; Data</span><span class="lang-ar">3. البيانات والخصوصية</span></a>
           <a href="#support" class="block py-1.5 text-slate-400 hover:text-white transition"><span class="lang-en">4. Billing &amp; Support</span><span class="lang-ar">4. الاشتراكات والدعم</span></a>
+
+          <div class="pt-5 mt-5 border-t border-slate-800/80 space-y-2">
+            <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 pb-1">
+              <span class="lang-en">Technical Guides</span>
+              <span class="lang-ar">أدلة تقنية</span>
+            </p>
+            <a href="guide-arabic-phone-e164-shopify.html" class="block py-1 text-xs text-slate-400 hover:text-blue-400 transition">
+              <span class="lang-en">Arabic Digits &amp; E.164 Guide</span>
+              <span class="lang-ar">دليل الأرقام العربية ومعيار E.164</span>
+            </a>
+            <a href="guide-stop-duplicate-cod-orders-shopify.html" class="block py-1 text-xs text-slate-400 hover:text-blue-400 transition">
+              <span class="lang-en">Stopping Duplicate COD Orders</span>
+              <span class="lang-ar">إيقاف الطلبات المكررة قبل الشحن</span>
+            </a>
+          </div>
         </div>
       </aside>
 
@@ -101,17 +117,25 @@
         </section>
 
         <section id="fixer" class="space-y-4 scroll-mt-24">
-          <h2 class="text-lg font-semibold text-white"><span class="lang-en">2. Fixer Order &amp; Phone Validator</span><span class="lang-ar">2. تطبيق Fixer Order &amp; Phone Validator</span></h2>
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <h2 class="text-lg font-semibold text-white"><span class="lang-en">2. Fixer Order &amp; Phone Validator</span><span class="lang-ar">2. تطبيق Fixer Order &amp; Phone Validator</span></h2>
+            <a href="https://apps.shopify.com/fixer-order-phone-validator" target="_blank" rel="noopener noreferrer" class="lang-en inline-flex items-center gap-1.5 text-xs font-medium text-emerald-400 bg-emerald-500/10 border border-emerald-500/25 hover:bg-emerald-500/20 px-3 py-1.5 rounded-lg transition">
+              Install from Shopify App Store &rarr;
+            </a>
+            <a href="https://apps.shopify.com/fixer-order-phone-validator?locale=ar" target="_blank" rel="noopener noreferrer" class="lang-ar inline-flex items-center gap-1.5 text-xs font-medium text-emerald-400 bg-emerald-500/10 border border-emerald-500/25 hover:bg-emerald-500/20 px-3 py-1.5 rounded-lg transition">
+              تثبيت من متجر تطبيقات شوبيفاي &larr;
+            </a>
+          </div>
 
-          <details class="group rounded-xl bg-[#0D1322] border border-slate-800/80 p-5">
+          <details class="group rounded-xl bg-[#0D1322] border border-slate-800/80 p-5" open>
             <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-medium text-slate-100">
               <span class="lang-en">How does Fixer Order &amp; Phone Validator work inside Shopify?</span>
               <span class="lang-ar">كيف يعمل تطبيق Fixer Order &amp; Phone Validator داخل متجر شوبيفاي؟</span>
               <svg class="chevron w-5 h-5 text-slate-400 shrink-0 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
             </summary>
-            <div class="mt-3 text-sm text-slate-400 leading-relaxed">
-              <p class="lang-en">When a new order arrives, Fixer Order &amp; Phone Validator checks the customer's phone number against international E.164 rules via Shopify backend webhooks. Valid numbers are cleanly formatted; invalid or unreachable numbers are automatically tagged with <code class="text-slate-200" dir="ltr">Fixer Invalid Phone</code> so your team catches them before shipping.</p>
-              <p class="lang-ar">بمجرد وصول طلب جديد، يفحص تطبيق Fixer Order &amp; Phone Validator رقم هاتف العميل في الخلفية عبر Shopify Webhooks وفق معيار E.164 الدولي. الأرقام الصحيحة يتم تنسيقها تلقائياً، والأرقام الناقصة أو غير الصالحة تأخذ وسم <code class="text-slate-200" dir="ltr">Fixer Invalid Phone</code> فوراً عشان فريقك يراجعها قبل ما يدفع مصاريف شحن على الفاضي.</p>
+            <div class="mt-3 text-sm text-slate-400 leading-relaxed space-y-2">
+              <p class="lang-en">When a new order arrives, Fixer checks the customer's phone number against international E.164 rules via Shopify backend webhooks. Valid local and Arabic-digit numbers are cleanly updated and tagged <code class="text-slate-200" dir="ltr">Fixer: E.164 Verified</code>; incomplete or unreachable numbers receive <code class="text-slate-200" dir="ltr">Fixer: Invalid Phone</code>; repeated orders within 24 hours receive <code class="text-slate-200" dir="ltr">Fixer: Duplicate Order</code> without auto-canceling anything.</p>
+              <p class="lang-ar">بمجرد وصول طلب جديد، يفحص التطبيق رقم هاتف العميل في الخلفية عبر Shopify Webhooks وفق معيار E.164 الدولي. الأرقام العربية والمحلية الصحيحة يتم تنسيقها وتحديثها داخل عنوان الشحن مع وسم <code class="text-slate-200" dir="ltr">Fixer: E.164 Verified</code>، بينما تأخذ الأرقام الناقصة أو غير الصالحة وسم <code class="text-slate-200" dir="ltr">Fixer: Invalid Phone</code>، وتأخذ الطلبات المكررة خلال 24 ساعة وسم <code class="text-slate-200" dir="ltr">Fixer: Duplicate Order</code> لتراجعها قبل الشحن بدون أي إلغاء تلقائي.</p>
             </div>
           </details>
 
@@ -122,8 +146,20 @@
               <svg class="chevron w-5 h-5 text-slate-400 shrink-0 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
             </summary>
             <div class="mt-3 text-sm text-slate-400 leading-relaxed">
-              <p class="lang-en">No. It runs entirely on the server side through Shopify's official Admin API and Webhooks, injecting zero heavy JavaScript into your storefront theme.</p>
-              <p class="lang-ar">لا إطلاقاً. التطبيق يعمل بالكامل في الخلفية عبر واجهات Shopify الرسمية (Admin API وWebhooks)، ولا يضيف أي ملفات ثقيلة على واجهة متجرك أو صفحة الدفع.</p>
+              <p class="lang-en">No. It runs entirely on the server side through Shopify's official Admin API and Webhooks, injecting zero JavaScript into your storefront theme.</p>
+              <p class="lang-ar">لا إطلاقاً. التطبيق يعمل بالكامل في الخلفية عبر واجهات Shopify الرسمية (Admin API وWebhooks)، ولا يضيف أي ملفات على قالب متجرك أو صفحة الدفع.</p>
+            </div>
+          </details>
+
+          <details class="group rounded-xl bg-[#0D1322] border border-slate-800/80 p-5">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-medium text-slate-100">
+              <span class="lang-en">Where can I install Fixer on my Shopify store?</span>
+              <span class="lang-ar">من أين أثبّت تطبيق Fixer على متجر شوبيفاي؟</span>
+              <svg class="chevron w-5 h-5 text-slate-400 shrink-0 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <div class="mt-3 text-sm text-slate-400 leading-relaxed">
+              <p class="lang-en">Fixer is officially published on the Shopify App Store. You can install it directly from <a href="https://apps.shopify.com/fixer-order-phone-validator" target="_blank" rel="noopener noreferrer" class="text-blue-400 hover:underline">apps.shopify.com/fixer-order-phone-validator</a> — no theme edits or manual setup required.</p>
+              <p class="lang-ar">التطبيق منشور رسمياً على متجر تطبيقات شوبيفاي. يمكنك تثبيته مباشرة من <a href="https://apps.shopify.com/fixer-order-phone-validator?locale=ar" target="_blank" rel="noopener noreferrer" class="text-blue-400 hover:underline">صفحة Fixer على Shopify App Store</a> — ويبدأ العمل تلقائياً بدون تعديل القالب أو إعدادات معقدة.</p>
             </div>
           </details>
         </section>
@@ -177,6 +213,7 @@
       <p>&copy; 2026 DOD Labs &bull; Ahmed Naaman</p>
       <div class="flex items-center gap-6">
         <a href="index.html" class="hover:text-slate-300 transition"><span class="lang-en">Home</span><span class="lang-ar">الرئيسية</span></a>
+        <a href="index.html#guides" class="hover:text-slate-300 transition"><span class="lang-en">Guides</span><span class="lang-ar">أدلة تقنية</span></a>
         <a href="support.html" class="hover:text-slate-300 transition"><span class="lang-en">Support</span><span class="lang-ar">الدعم الفني</span></a>
         <a href="privacy.html" class="hover:text-slate-300 transition"><span class="lang-en">Privacy Policy</span><span class="lang-ar">سياسة الخصوصية</span></a>
         <a href="terms.html" class="hover:text-slate-300 transition"><span class="lang-en">Terms of Service</span><span class="lang-ar">الشروط القانونية</span></a>
